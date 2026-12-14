@@ -1,0 +1,32 @@
+#pragma code_page(65001)
+LANGUAGE 4, 2
+101 ICON "app.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004L
+FILETYPE 1
+FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "gitlibingchen"
+            VALUE "FileDescription", "标点助手 · 中英文标点快捷输入"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "InternalName", "PunctuationAssistant"
+            VALUE "LegalCopyright", "Copyright © 2026 gitlibingchen"
+            VALUE "OriginalFilename", "标点助手.exe"
+            VALUE "ProductName", "标点助手"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
